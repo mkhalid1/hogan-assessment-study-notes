@@ -14,7 +14,7 @@ Hogan describes the HDS as measuring qualities that "emerge in times of increase
 |---|---|---|
 | **Excitable** | has dramatic emotional peaks and troughs about people and projects | Volatile, Easily Disappointed, No Direction |
 | **Skeptical** | is cynical and expects to be let down or betrayed | Cynical, Mistrusting, Grudges |
-| **Cautious** | avoids risk even when the risk has been assessed and is reasonable | Avoidant, Fearful, Unassertive |
+| **Cautious** | avoids risk even when the risk has been assessed and is reasonable, mainly out of fear of failing | Avoidant, Fearful, Unassertive |
 | **Reserved** | withdraws and seems indifferent to other people's feelings | Introverted, Unsocial, Tough |
 | **Leisurely** | seems cooperative but quietly follows their own agenda | Passive Aggressive, Unappreciated, Irritated |
 | **Bold** | is overly self-confident and self-promoting | Entitled, Overconfidence, Fantasized Talent |
@@ -22,7 +22,7 @@ Hogan describes the HDS as measuring qualities that "emerge in times of increase
 | **Colorful** | seeks attention and becomes dramatic or distracted | Public Confidence, Distractible, Self-Display |
 | **Imaginative** | offers unusual, impractical ideas and can seem unpredictable | Eccentric, Special Sensitivity, Creative Thinking |
 | **Diligent** | sets very high standards and tends to micromanage | Standards, Perfectionistic, Organized |
-| **Dutiful** | is overly eager to please the people in charge | Indecisive, Ingratiating, Conforming |
+| **Dutiful** | is overly eager to please the people in charge and waits for their approval before deciding | Indecisive, Ingratiating, Conforming |
 
 Scale descriptions follow Hogan's HDS page, put into our own words. Subscale names come from Hogan's HDS subscale technical supplement.
 
@@ -58,7 +58,7 @@ As with the HPI, there are no points to lose. These traps make your profile less
 
 - **Treating "dark side" as "bad person".** The HDS describes risks that come with strengths. A Bold leader often wins confidence; the risk is not listening.
 - **Answering only about your best behaviour.** The HDS is about strain. Leaving that out gives a profile that will not match what colleagues see.
-- **Panicking about one high score.** Hogan's research treats scores of 70 and above as moderate risk and 90 and above as high risk. Hogan's FAQ expects every profile to show some strengths and some risks, so a few elevated scales are normal and give you specific things to work on.
+- **Panicking about one high score.** Hogan's research treats scores of 70 and above as moderate risk and 90 and above as high risk; below 70 is not flagged as a risk on that scale. Hogan's FAQ expects every profile to show some strengths and some risks, so a few elevated scales are normal and give you specific things to work on.
 - **Assuming low is always good.** See [the low end matters too](#the-low-end-matters-too).
 - **Over-reading single subscales.** Subscales have only four or five statements each, so small changes can move them a lot. Hogan warns about this for HPI subscales too.
 

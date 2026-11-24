@@ -20,7 +20,7 @@ Hogan says the HPI measures "how we relate to others when we are at our best". I
 | **Inquisitive** | imaginative, quick-witted | practical, can seem uninventive |
 | **Learning Approach** | interested in learning, insightful | hands-on learner, less keen on formal study |
 
-The descriptors in the table follow the wording on Hogan's HPI page. Notice that the low end is not "bad". A low Interpersonal Sensitivity score can mean someone who gives honest, direct feedback, which some jobs need. A high Prudence score can mean someone so attached to the plan that they struggle when it changes.
+The descriptors in the table follow the wording on Hogan's HPI page. Notice that the low end is not "bad". A low Interpersonal Sensitivity score can mean someone who gives honest, direct feedback, which some jobs need. A high Prudence score can mean someone so attached to the plan that they struggle when it changes. Hogan's FAQ puts it plainly: "There is no such thing as an ideal score or personality profile."
 
 **The key idea:** the HPI measures **reputation**, meaning how other people are likely to see you, not a hidden "true self". Hogan's own advice says it is fine to answer the way you would describe yourself in an interview, because that is how reputation works.
 
@@ -100,7 +100,7 @@ Each snapshot describes how a person typically comes across at work. Name the HP
 
 ### Part 2: reading a profile
 
-HPI results are reported as percentiles against a norm group of working adults. As a rough guide for these items, treat 65 and above as high, 35 and below as low, and the rest as middling. That split is our simplification for practice, not a Hogan cut-off.
+HPI results are reported as percentiles against a norm group of working adults. A percentile is the share of that group you scored the same as or higher than, so 70 means you matched or beat about 70% of them. A "development point" is the area a feedback coach suggests working on, usually the drawback of a very high or very low scale. As a rough guide for these items, treat 65 and above as high, 35 and below as low, and the rest as middling. That split is our simplification for practice, not a Hogan cut-off.
 
 **Item 7.** A candidate for a field sales role has Ambition 88, Sociability 82, Prudence 18. Which development point would a feedback coach most likely raise?
 

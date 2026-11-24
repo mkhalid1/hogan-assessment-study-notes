@@ -17,15 +17,15 @@ Hogan says the MVPI measures "the core goals, values, drivers, and interests tha
 | **Hedonism** | prefer fun, lively, open-minded settings | prefer serious, businesslike settings |
 | **Altruistic** | value helping people and customer-focused work | put productivity ahead of morale |
 | **Affiliation** | value teamwork and social contact | prefer working alone and value independence |
-| **Tradition** | prefer the status quo and established ways | value flexibility and challenging procedures |
-| **Security** | prefer consistency and avoid unnecessary risk | value experimentation and adventurous settings |
+| **Tradition** | prefer the status quo and established ways of doing things, and respect for standards | value flexibility and challenging procedures |
+| **Security** | prefer consistency, predictability and stability, and avoid unnecessary risk | value experimentation and adventurous settings |
 | **Commerce** | focus on the bottom line and financial matters | value relationships over profit |
 | **Aesthetics** | value creativity, style and how things look | value practicality, routine and repetition |
 | **Science** | value analysis, data and objective facts | rely on intuition, experience and people |
 
 The table follows the high and low interpretations on Hogan's MVPI page, in our own words.
 
-**Values are about fit, not ability.** A low Commerce score does not mean someone is bad with money. It means profit is not what gets them out of bed. Someone with high Altruistic and low Commerce may be a superb salesperson, but they will probably be happier selling something they believe helps people.
+**Values are about fit, not ability.** A low Commerce score does not mean someone is bad with money, and a low Altruistic score does not mean someone is unkind. It means profit is not what gets them out of bed. Someone with high Altruistic and low Commerce may be a superb salesperson, but they will probably be happier selling something they believe helps people.
 
 ## How the questions look
 
