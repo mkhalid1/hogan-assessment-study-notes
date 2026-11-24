@@ -54,7 +54,7 @@ About 15 to 20 minutes on average, per Hogan. There is no reason to rush, and no
 
 ## Practice items
 
-These 12 worked examples are original, written for these notes. They train you to read an MVPI profile and talk about fit.
+These 5 worked examples are original, written for these notes. They train you to read an MVPI profile and talk about fit.
 
 ### Part 1: which value is this?
 
@@ -66,16 +66,8 @@ Each snapshot describes what someone finds most rewarding at work. Name the MVPI
 
 **Item 3.** Luis likes a job where he knows what the week will bring, the employer is stable, and he does not have to take big gambles.
 
-**Item 4.** Grace is happiest building a model from the raw data before anyone makes a decision, and she gets frustrated when people go with gut feel.
-
-**Item 5.** Ben enjoys working alone with headphones on and finds open-plan offices draining.
-
-**Item 6.** Sofia keeps a close eye on margins and is most motivated when a deal improves the company's profit.
-
-**Item 7.** Theo designs packaging and cares deeply about how a product looks and feels, not only whether it works.
-
 <details>
-<summary>Answers and explanations, items 1 to 7</summary>
+<summary>Answers and explanations, items 1 to 3</summary>
 
 **Item 1: Recognition, high.** Valuing public acknowledgement and visible work. *Why not Power:* Kofi wants to be seen, not necessarily to be in charge.
 
@@ -83,70 +75,40 @@ Each snapshot describes what someone finds most rewarding at work. Name the MVPI
 
 **Item 3: Security, high.** Consistency, predictability and avoiding unnecessary risk. *Why not Tradition:* Tradition is about respecting established ways and the status quo; Luis's focus is stability and low risk.
 
-**Item 4: Science, high.** Valuing analysis, data and objective facts over intuition.
-
-**Item 5: Affiliation, low.** Preferring to work alone and valuing independence. *Why not Hedonism:* Hedonism is about fun versus formality, not about working with people.
-
-**Item 6: Commerce, high.** A focus on the bottom line and financial matters. *Why not Power:* Sofia is motivated by profit, not by getting ahead or leading.
-
-**Item 7: Aesthetics, high.** Valuing creativity, style and appearance.
-
 </details>
 
 ### Part 2: fit
 
-**Item 8.** A candidate scores high on Power and Commerce and low on Security. Which role and culture is the best match?
+**Item 4.** A candidate scores high on Power and Commerce and low on Security. Which role and culture is the best match?
 
 - A. A commission-based sales role in a fast-growing start-up, with a clear path to team leader
 - B. A records-management role in a long-established public body with fixed procedures
 - C. A volunteer coordinator role in a small charity
 
-**Item 9.** A candidate scores high on Tradition and Security and low on Hedonism. Which workplace is the likely best fit?
-
-- A. A creative agency that changes its processes every quarter and has a games room
-- B. An established firm with clear procedures, stable teams and a professional tone
-- C. A start-up that rewards bold experiments
-
-**Item 10.** A hiring manager says, "Our team culture is all about celebrating wins loudly and having fun." Which candidate values profile matches that culture best?
-
-- A. High Recognition, high Hedonism
-- B. Low Recognition, low Hedonism
-- C. High Science, high Security
-
 ### Part 3: reading the report sensibly
 
-**Item 11.** "A low Altruistic score means the person is unkind." True or false?
-
-**Item 12.** A candidate's MVPI shows low Recognition. In an interview, which question would help the interviewer most?
-
-- A. "How do you like your work to be acknowledged, and how do you feel about presenting to large groups?"
-- B. "Why don't you care about doing a good job?"
-- C. "Why are you unkind to customers?"
+**Item 5.** "A low Altruistic score means the person is unkind." True or false?
 
 <details>
-<summary>Answers and explanations, items 8 to 12</summary>
+<summary>Answers and explanations, items 4 to 5</summary>
 
-**Item 8: A.** High Power fits a path to leadership, high Commerce fits commission and profit, low Security fits a risky, fast-changing start-up. *Why not B:* fixed procedures and stability suit high Security, not low. *Why not C:* nothing in the profile points to helping others.
+**Item 4: A.** High Power fits a path to leadership, high Commerce fits commission and profit, low Security fits a risky, fast-changing start-up. *Why not B:* fixed procedures and stability suit high Security, not low. *Why not C:* nothing in the profile points to helping others.
 
-**Item 9: B.** High Tradition and Security suit established procedures and stability; low Hedonism suits a serious, professional tone. *Why not A or C:* constant change and experiments clash with high Tradition and Security.
-
-**Item 10: A.** Celebrating wins publicly suits high Recognition, and a fun culture suits high Hedonism. *Why not B:* that profile would prefer quiet acknowledgement and a businesslike setting.
-
-**Item 11: False.** A low Altruistic score means the person values their own work and productivity more than morale and helping roles. It describes what motivates them, not whether they are kind.
-
-**Item 12: A.** Low Recognition is about preferring to share credit and avoid the spotlight. Asking how they like to be acknowledged is fair and useful. *Why not B and C:* Recognition says nothing about effort or kindness.
+**Item 5: False.** A low Altruistic score means the person values their own work and productivity more than morale and helping roles. It describes what motivates them, not whether they are kind.
 
 </details>
 
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | Recognition, high | Altruistic, high | Security, high | Science, high | Affiliation, low | Commerce, high | Aesthetics, high | A | B | A | False | A |
+| Item | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Answer | Recognition, high | Altruistic, high | Security, high | A | False |
 
-- **11 to 12:** you understand the MVPI and can talk about values and fit in an interview.
-- **8 to 10:** check the pairs that get mixed up: Recognition and Power, Altruistic and Affiliation, Security and Tradition.
-- **7 or fewer:** reread the values table and say the high and low end of each value out loud.
+- **5:** you understand the MVPI and can talk about values and fit in an interview.
+- **3 to 4:** check the pairs that get mixed up: Recognition and Power, Altruistic and Affiliation, Security and Tradition.
+- **2 or fewer:** reread the values table and say the high and low end of each value out loud.
+
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
 
 ## Next step
 

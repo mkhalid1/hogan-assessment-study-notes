@@ -68,54 +68,32 @@ Hogan gives 15 to 20 minutes on average. There is no penalty for taking a little
 
 ## Practice items
 
-These 12 worked examples are original, written for these notes. They train you to read an HDS report, not to change your answers.
+These 5 worked examples are original, written for these notes. They train you to read an HDS report, not to change your answers.
 
 ### Part 1: which scale is this?
 
 Each snapshot describes how someone behaves when they are under strain. Name the HDS scale.
 
-**Item 1.** On launch week, Amir rewrites a junior colleague's slides himself at midnight because the fonts are inconsistent, then checks every number in the team's spreadsheet.
+**Item 1.** When her manager suggests a new reporting format, Leah agrees warmly in the meeting, then keeps using the old one and complains privately that nobody asked her.
 
-**Item 2.** When her manager suggests a new reporting format, Leah agrees warmly in the meeting, then keeps using the old one and complains privately that nobody asked her.
+**Item 2.** Under a tight deadline, Chris announces he alone can save the project, dismisses a colleague's warning and takes credit when it works out.
 
-**Item 3.** Under a tight deadline, Chris announces he alone can save the project, dismisses a colleague's warning and takes credit when it works out.
-
-**Item 4.** When a supplier is late, Jo concludes they are deliberately trying to cheat the company and refuses to deal with them again.
-
-**Item 5.** Faced with a choice between two reasonable options, Priyanka keeps asking for more data and delays the decision for weeks for fear of getting it wrong.
-
-**Item 6.** To close a deal before the quarter ends, Marco skips the required compliance check and offers the client a discount he is not authorised to give, sure he can talk his way out of it later.
+**Item 3.** Faced with a choice between two reasonable options, Priyanka keeps asking for more data and delays the decision for weeks for fear of getting it wrong.
 
 <details>
-<summary>Answers and explanations, items 1 to 6</summary>
+<summary>Answers and explanations, items 1 to 3</summary>
 
-**Item 1: Diligent.** Very high standards turning into micromanaging and redoing others' work. *Why not Dutiful:* Amir is not trying to please his boss; he is trying to make the work perfect.
+**Item 1: Leisurely.** Outwardly cooperative, privately resistant and feeling unappreciated. *Why not Skeptical:* she is not suspicious of her manager's motives; she simply resists quietly.
 
-**Item 2: Leisurely.** Outwardly cooperative, privately resistant and feeling unappreciated. *Why not Skeptical:* she is not suspicious of her manager's motives; she simply resists quietly.
+**Item 2: Bold.** Overconfidence and entitlement, dismissing warnings, taking credit. *Why not Colorful:* Colorful is about attention and drama; Chris is about believing he is the only one who can do it.
 
-**Item 3: Bold.** Overconfidence and entitlement, dismissing warnings, taking credit. *Why not Colorful:* Colorful is about attention and drama; Chris is about believing he is the only one who can do it.
-
-**Item 4: Skeptical.** Expecting bad intent and holding a grudge. *Why not Excitable:* Jo is not swinging between enthusiasm and disappointment; she assumes the worst about motives.
-
-**Item 5: Cautious.** Fear of failure leading to avoidance of a reasonable risk. *Why not Dutiful (Indecisive):* Dutiful indecision is about waiting for a superior's approval; here the driver is fear of being wrong.
-
-**Item 6: Mischievous.** Taking risks, bending rules and relying on charm to get away with it. *Why not Bold:* Marco is not claiming he is the only one who can do the job; he is testing limits. *Why not Colorful:* nothing here is about seeking attention or the spotlight.
+**Item 3: Cautious.** Fear of failure leading to avoidance of a reasonable risk. *Why not Dutiful (Indecisive):* Dutiful indecision is about waiting for a superior's approval; here the driver is fear of being wrong.
 
 </details>
 
-### Part 2: groups and risk levels
+### Part 2: risk levels
 
-**Item 7.** A coach says a client's three highest HDS scales are Excitable, Reserved and Cautious. Which group do they belong to?
-
-**Item 8.** Which group contains Diligent and Dutiful?
-
-**Item 9.** On the risk ranges Hogan's research uses, how would you describe a score of 93 on Colorful?
-
-- A. Low risk
-- B. Moderate risk
-- C. High risk
-
-**Item 10.** A score of 74 on Skeptical sits in which range?
+**Item 4.** A score of 74 on Skeptical sits in which range?
 
 - A. Low risk
 - B. Moderate risk
@@ -123,42 +101,30 @@ Each snapshot describes how someone behaves when they are under strain. Name the
 
 ### Part 3: reading the report sensibly
 
-**Item 11.** "A score of 95 on Bold means this person will fail as a leader." True or false?
-
-**Item 12.** Your HDS shows Imaginative at 88. Which is the most useful development question?
-
-- A. "How do I make sure my new ideas are practical and that others can follow them under pressure?"
-- B. "How do I stop having ideas?"
-- C. "Which answers should I change next time?"
+**Item 5.** "A score of 95 on Bold means this person will fail as a leader." True or false?
 
 <details>
-<summary>Answers and explanations, items 7 to 12</summary>
+<summary>Answers and explanations, items 4 to 5</summary>
 
-**Item 7: Moving away from people.** Excitable, Skeptical, Cautious, Reserved and Leisurely make up that group.
+**Item 4: B, moderate risk.** 70 to 89 falls in the moderate range; 90 and above is high.
 
-**Item 8: Moving toward people.** Diligent and Dutiful both show up as trying too hard, to meet standards or to please.
-
-**Item 9: C, high risk.** Hogan's research treats 90 and above as high risk.
-
-**Item 10: B, moderate risk.** 70 to 89 falls in the moderate range; 90 and above is high.
-
-**Item 11: False.** An elevated score is a risk that may show up under strain. Hogan's FAQ says scores need to be read against the job and the person's goals, and the HDS is mainly used for development. The useful question is how the person keeps that confidence from turning into not listening.
-
-**Item 12: A.** A high Imaginative score comes with creativity. The development work is making ideas usable, not stopping them. *Why not C:* changing answers would only make the report less accurate, and Hogan says scores rarely shift much between attempts unless responding is careless.
+**Item 5: False.** An elevated score is a risk that may show up under strain. Hogan's FAQ says scores need to be read against the job and the person's goals, and the HDS is mainly used for development. The useful question is how the person keeps that confidence from turning into not listening.
 
 </details>
 
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | Diligent | Leisurely | Bold | Skeptical | Cautious | Mischievous | Moving away | Moving toward | C | B | False | A |
+| Item | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Answer | Leisurely | Bold | Cautious | B | False |
 
-- **11 to 12:** you can read an HDS report with confidence and turn it into a development plan.
-- **8 to 10:** check the pairs people confuse most: Bold and Colorful, Cautious and Dutiful, Leisurely and Skeptical.
-- **7 or fewer:** reread the scale table and the three groups, then try the items again tomorrow.
+- **5:** you can read an HDS report with confidence and turn it into a development plan.
+- **3 to 4:** check the pairs people confuse most: Bold and Colorful, Cautious and Dutiful, Leisurely and Skeptical.
+- **2 or fewer:** reread the scale table and the three groups, then try the items again tomorrow.
 
 This score measures your understanding of the HDS, not your personality.
+
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
 
 ## Next step
 

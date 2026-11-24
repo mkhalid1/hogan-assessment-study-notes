@@ -9,7 +9,7 @@ Preparing for a personality inventory is different from cramming for an exam. Yo
 | Day | Focus | What to do |
 |---|---|---|
 | 1 | Baseline | Read the [overview](test-overview.md). Take the [diagnostic](diagnostic.md). Note which inventory you understand least. |
-| 2 | HPI | Read the [HPI guide](sections/hpi.md) and do its 12 worked examples. For each of the seven scales, write one sentence on where you think you sit and one real example. |
+| 2 | HPI | Read the [HPI guide](sections/hpi.md) and do its 5 worked examples. For each of the seven scales, write one sentence on where you think you sit and one real example. |
 | 3 | HDS | Read the [HDS guide](sections/hds.md) and do its items. Write down two situations where stress brought out a side of you that you are not proud of. Which scales do they sound like? |
 | 4 | MVPI | Read the [MVPI guide](sections/mvpi.md) and do its items. List the three things that most energise you at work and the two that drain you. |
 | 5 | Format | Read [answering honestly and well](answering-well.md). Take a practice run, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), to get used to rating statements for 20 minutes. |

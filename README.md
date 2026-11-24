@@ -1,13 +1,13 @@
 # Hogan Assessment Study Notes
 
-A free, complete guide to the Hogan personality assessments: what the HPI, HDS and MVPI measure, what every scale means at work, how scoring and percentiles really work, how to answer honestly and calmly, and how to prepare for the feedback session or interview that often follows. There are no right answers to memorise on a personality inventory, so the 45 practice items here are worked examples that teach you to read a Hogan profile. Facts about the Hogan come only from Hogan Assessments' own pages and documents, each one [cited](docs/sources.md).
+A free, complete guide to the Hogan personality assessments: what the HPI, HDS and MVPI measure, what every scale means at work, how scoring and percentiles really work, how to answer honestly and calmly, and how to prepare for the feedback session or interview that often follows. There are no right answers to memorise on a personality inventory, so the 21 practice items here are worked examples that teach you to read a Hogan profile. Facts about the Hogan come only from Hogan Assessments' own pages and documents, each one [cited](docs/sources.md).
 
 Want to see the format first? Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
 
 ## Start here
 
-1. **Check what you understand.** Take the [15-minute diagnostic](docs/diagnostic.md). It has three items for each inventory and shows where to start.
-2. **Read the inventory you know least.** Open its guide below, learn what each scale means, then do its 12 worked examples.
+1. **Check what you understand.** Take the [15-minute diagnostic](docs/diagnostic.md). It has two items for each inventory and shows where to start.
+2. **Read the inventory you know least.** Open its guide below, learn what each scale means, then do its 5 worked examples.
 3. **Follow a plan.** Use the [7-day plan](docs/study-plans.md#7-day-plan), or the [2-day plan](docs/study-plans.md#2-day-plan) if your invitation has already arrived. Read [answering honestly and well](docs/answering-well.md) before the real thing.
 
 ## Quick facts
@@ -35,7 +35,7 @@ Sources: [Hogan FAQ](https://www.hoganassessments.com/faq/) and Hogan's [HPI](ht
 | Hogan Development Survey (HDS) | How strengths can become risks under strain | Excitable, Skeptical, Cautious, Reserved, Leisurely, Bold, Mischievous, Colorful, Imaginative, Diligent, Dutiful | [HDS](docs/sections/hds.md) |
 | Motives, Values, Preferences Inventory (MVPI) | What motivates you and which cultures suit you | Recognition, Power, Hedonism, Altruistic, Affiliation, Tradition, Security, Commerce, Aesthetics, Science | [MVPI](docs/sections/mvpi.md) |
 
-Every inventory guide has the same parts: what it measures, how the statements look, a method for answering accurately, the traps that make a profile less useful, timing, 12 original worked examples with explanations, and a score table that checks your understanding.
+Every inventory guide has the same parts: what it measures, how the statements look, a method for answering accurately, the traps that make a profile less useful, timing, 5 original worked examples with explanations, and a score table that checks your understanding.
 
 ## Contents
 
@@ -161,7 +161,7 @@ Every inventory guide has the same parts: what it measures, how the statements l
 
 ## About the practice items
 
-All 45 practice items (36 in the inventory guides and 9 in the diagnostic) are original, written for these notes. None are taken from Hogan's inventories, reports or materials, and none show real Hogan statements. They test whether you understand what each scale means, not how to answer the inventory, because a personality inventory has no right answers and Hogan says it watches for attempts to fake.
+All 21 practice items (15 in the inventory guides and 6 in the diagnostic) are original, written for these notes. None are taken from Hogan's inventories, reports or materials, and none show real Hogan statements. They test whether you understand what each scale means, not how to answer the inventory, because a personality inventory has no right answers and Hogan says it watches for attempts to fake.
 
 ## Contributing
 

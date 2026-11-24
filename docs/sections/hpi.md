@@ -63,38 +63,26 @@ There is no strict clock on the HPI. Hogan gives 15 to 20 minutes as the average
 
 ## Practice items
 
-You cannot practise HPI answers, because there are none to get right. What you can practise is **reading an HPI profile**, which helps you prepare for a feedback conversation or an interview that refers to your results. These 12 worked examples are original, written for these notes, and not taken from Hogan's materials.
+You cannot practise HPI answers, because there are none to get right. What you can practise is **reading an HPI profile**, which helps you prepare for a feedback conversation or an interview that refers to your results. These 5 worked examples are original, written for these notes, and not taken from Hogan's materials.
 
 ### Part 1: which scale is this?
 
 Each snapshot describes how a person typically comes across at work. Name the HPI scale and whether it describes the high or the low end.
 
-**Item 1.** Dev volunteers for the regional manager vacancy, sets himself a target to double his team's output, and gets restless when there is no clear next step up.
+**Item 1.** Ana keeps a detailed project plan, double-checks every figure before a report goes out and never misses a deadline. She finds it hard when priorities change at the last minute.
 
-**Item 2.** Ana keeps a detailed project plan, double-checks every figure before a report goes out and never misses a deadline. She finds it hard when priorities change at the last minute.
+**Item 2.** Mei is the person who chats to everyone in the kitchen, starts the team social and fills silences in meetings.
 
-**Item 3.** When a client shouted at Sam on the phone, he stayed level, finished the call politely and moved straight on to the next task without dwelling on it.
-
-**Item 4.** Mei is the person who chats to everyone in the kitchen, starts the team social and fills silences in meetings.
-
-**Item 5.** Tom tells colleagues exactly what he thinks of their work, without softening it. Some value his honesty; others find him blunt.
-
-**Item 6.** Rosa learns best by trying things on the job. She avoids long training courses and reading manuals when she can.
+**Item 3.** Tom tells colleagues exactly what he thinks of their work, without softening it. Some value his honesty; others find him blunt.
 
 <details>
-<summary>Answers and explanations, items 1 to 6</summary>
+<summary>Answers and explanations, items 1 to 3</summary>
 
-**Item 1: Ambition, high.** Seeking leadership, setting stretching targets and wanting the next step up are the energetic, competitive pattern Hogan links to high Ambition. *Why not Sociability:* nothing here is about enjoying company or talking; it is about getting ahead.
+**Item 1: Prudence, high.** Planning, checking and reliability are the organised, dependable end. The difficulty with sudden change is the typical drawback of a very high score. *Why not Adjustment:* the snapshot is about structure and rules, not about staying calm.
 
-**Item 2: Prudence, high.** Planning, checking and reliability are the organised, dependable end. The difficulty with sudden change is the typical drawback of a very high score. *Why not Adjustment:* the snapshot is about structure and rules, not about staying calm.
+**Item 2: Sociability, high.** Outgoing and talkative, seeking interaction. *Why not Interpersonal Sensitivity:* Sociability is about how much you seek people out; Interpersonal Sensitivity is about how warm and tactful you are once you are with them.
 
-**Item 3: Adjustment, high.** Staying calm and steady under pressure, then moving on, is the high end of Adjustment. *Why not Interpersonal Sensitivity:* being polite on one call is not the same as being warm in general; the point of the snapshot is composure under stress.
-
-**Item 4: Sociability, high.** Outgoing and talkative, seeking interaction. *Why not Interpersonal Sensitivity:* Sociability is about how much you seek people out; Interpersonal Sensitivity is about how warm and tactful you are once you are with them.
-
-**Item 5: Interpersonal Sensitivity, low.** Direct and frank, sometimes seen as tough. *Why not low Adjustment:* he is not moody or self-critical; he is blunt with others.
-
-**Item 6: Learning Approach, low.** Hogan describes low scorers as hands-on learners. *Why not low Inquisitive:* Inquisitive is about imagination and new ideas; Rosa may have plenty of ideas but prefers learning by doing over formal study.
+**Item 3: Interpersonal Sensitivity, low.** Direct and frank, sometimes seen as tough. *Why not low Adjustment:* he is not moody or self-critical; he is blunt with others.
 
 </details>
 
@@ -102,64 +90,38 @@ Each snapshot describes how a person typically comes across at work. Name the HP
 
 HPI results are reported as percentiles against a norm group of working adults. A percentile is the share of that group you scored the same as or higher than, so 70 means you matched or beat about 70% of them. A "development point" is the area a feedback coach suggests working on, usually the drawback of a very high or very low scale. As a rough guide for these items, treat 65 and above as high, 35 and below as low, and the rest as middling. That split is our simplification for practice, not a Hogan cut-off.
 
-**Item 7.** A candidate for a field sales role has Ambition 88, Sociability 82, Prudence 18. Which development point would a feedback coach most likely raise?
-
-- A. Building confidence to approach new customers
-- B. Following through on paperwork, process and agreed plans
-- C. Becoming more competitive
-
-**Item 8.** A candidate for a quality-control analyst role has Prudence 85, Inquisitive 22, Sociability 25. Which is the best summary of how they are likely to come across?
-
-- A. Careful, practical and comfortable working alone
-- B. Creative, chatty and spontaneous
-- C. Competitive and keen to lead
-
-**Item 9.** A team leader has Adjustment 15 and Ambition 80. In a feedback session, which question is the most useful to explore?
+**Item 4.** A team leader has Adjustment 15 and Ambition 80. In a feedback session, which question is the most useful to explore?
 
 - A. "How do you show your energy to your team?"
 - B. "How do people around you see you when things go wrong and the pressure is on?"
 - C. "Why do you avoid leadership roles?"
 
-**Item 10.** Two applicants for the same role both score Inquisitive 50. Which statement is correct?
-
-- A. They answered every statement identically.
-- B. Each scored around the middle of the norm group on that scale.
-- C. Both failed that scale.
-
 ### Part 3: true or false
 
-**Item 11.** "There is an ideal HPI profile that every employer is looking for." True or false?
-
-**Item 12.** "An HPI percentile of 70 on Sociability means the person agreed with 70% of the Sociability statements." True or false?
+**Item 5.** "An HPI percentile of 70 on Sociability means the person agreed with 70% of the Sociability statements." True or false?
 
 <details>
-<summary>Answers and explanations, items 7 to 12</summary>
+<summary>Answers and explanations, items 4 to 5</summary>
 
-**Item 7: B.** High Ambition and Sociability suit sales. Low Prudence is linked to flexibility and impulsiveness, so the likely development point is structure and follow-through. *Why not A:* high Sociability and Ambition suggest approaching people is a strength already. *Why not C:* Ambition is already high.
+**Item 4: B.** Low Adjustment is linked to being self-critical and moody under stress. Asking how others see you under pressure is the useful conversation. *Why not A:* energy is not the concern, Ambition is high. *Why not C:* high Ambition suggests the person seeks leadership.
 
-**Item 8: A.** High Prudence points to careful and dependable, low Inquisitive to practical, low Sociability to quiet and independent. *Why not B:* that describes the opposite profile on all three scales.
-
-**Item 9: B.** Low Adjustment is linked to being self-critical and moody under stress. Asking how others see you under pressure is the useful conversation. *Why not A:* energy is not the concern, Ambition is high. *Why not C:* high Ambition suggests the person seeks leadership.
-
-**Item 10: B.** Percentiles compare you with a norm group. A score of 50 means you sit near the middle of that group. *Why not A:* many different answer patterns produce the same scale score. *Why not C:* there is no pass or fail on the HPI.
-
-**Item 11: False.** Hogan's FAQ says "There is no such thing as an ideal score or personality profile", and that scores should be read against the person's job and goals. A great profile for sales may be a poor fit for audit.
-
-**Item 12: False.** A percentile is a comparison with other people. A score of 70 means the person scored the same as or higher than about 70% of the norm group, not that they agreed with 70% of the statements.
+**Item 5: False.** A percentile is a comparison with other people. A score of 70 means the person scored the same as or higher than about 70% of the norm group, not that they agreed with 70% of the statements.
 
 </details>
 
 ## Score yourself
 
-| Item | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Answer | Ambition, high | Prudence, high | Adjustment, high | Sociability, high | Interpersonal Sensitivity, low | Learning Approach, low | B | A | B | B | False | False |
+| Item | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Answer | Prudence, high | Sociability, high | Interpersonal Sensitivity, low | B | False |
 
-- **11 to 12:** you can read an HPI profile well. You are ready for a feedback conversation or interview questions about your results.
-- **8 to 10:** reread the scale table and the difference between Sociability and Interpersonal Sensitivity, the pair most people mix up.
-- **7 or fewer:** go back to [What it measures](#what-it-measures) and write each scale's high and low end from memory before moving on.
+- **5:** you can read an HPI profile well. You are ready for a feedback conversation or interview questions about your results.
+- **3 to 4:** reread the scale table and the difference between Sociability and Interpersonal Sensitivity, the pair most people mix up.
+- **2 or fewer:** go back to [What it measures](#what-it-measures) and write each scale's high and low end from memory before moving on.
 
 This score measures how well you understand the HPI. It says nothing about your own personality, and it will not change your result on the real inventory.
+
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
 
 ## Next step
 
