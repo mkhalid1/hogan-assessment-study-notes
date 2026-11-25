@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [How scoring works](scoring.md) · Next: [For leaders: feedback and development](feedback-and-development.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [How scoring works](scoring.md) · Next: [For leaders: feedback and development](feedback-and-development.md)
+<!-- /nav:top -->
 
 # Study plans
 
@@ -51,4 +53,6 @@ If you have only one evening, read the three "What it measures" tables and [answ
 
 ---
 
-<!-- nav:bottom -->← Previous: [How scoring works](scoring.md) | Next: [For leaders: feedback and development](feedback-and-development.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [How scoring works](scoring.md) | Next: [For leaders: feedback and development](feedback-and-development.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

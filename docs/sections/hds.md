@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Hogan Personality Inventory (HPI)](hpi.md) · Next: [Motives, Values, Preferences Inventory (MVPI)](mvpi.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Hogan Personality Inventory (HPI)](hpi.md) · Next: [Motives, Values, Preferences Inventory (MVPI)](mvpi.md)
+<!-- /nav:top -->
 
 # Hogan Development Survey (HDS)
 
@@ -132,4 +134,6 @@ Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practi
 
 ---
 
-<!-- nav:bottom -->← Previous: [Hogan Personality Inventory (HPI)](hpi.md) | Next: [Motives, Values, Preferences Inventory (MVPI)](mvpi.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Hogan Personality Inventory (HPI)](hpi.md) | Next: [Motives, Values, Preferences Inventory (MVPI)](mvpi.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

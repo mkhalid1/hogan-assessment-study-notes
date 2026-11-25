@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [Motives, Values, Preferences Inventory (MVPI)](sections/mvpi.md) · Next: [How scoring works](scoring.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [Motives, Values, Preferences Inventory (MVPI)](sections/mvpi.md) · Next: [How scoring works](scoring.md)
+<!-- /nav:top -->
 
 # Answering honestly and well
 
@@ -64,4 +66,6 @@ A practice run helps with the second column's temptation: once the format is fam
 
 ---
 
-<!-- nav:bottom -->← Previous: [Motives, Values, Preferences Inventory (MVPI)](sections/mvpi.md) | Next: [How scoring works](scoring.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Motives, Values, Preferences Inventory (MVPI)](sections/mvpi.md) | Next: [How scoring works](scoring.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

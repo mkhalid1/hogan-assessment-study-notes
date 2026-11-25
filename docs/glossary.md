@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [FAQ](faq.md) · Next: [Sources](sources.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [FAQ](faq.md) · Next: [Sources](sources.md)
+<!-- /nav:top -->
 
 # Glossary
 
@@ -50,4 +52,6 @@ Terms you will see in Hogan invitations, reports and feedback sessions, in plain
 
 ---
 
-<!-- nav:bottom -->← Previous: [FAQ](faq.md) | Next: [Sources](sources.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [FAQ](faq.md) | Next: [Sources](sources.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

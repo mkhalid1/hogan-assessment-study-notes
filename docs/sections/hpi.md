@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Hogan Development Survey (HDS)](hds.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [15-minute diagnostic](../diagnostic.md) · Next: [Hogan Development Survey (HDS)](hds.md)
+<!-- /nav:top -->
 
 # Hogan Personality Inventory (HPI)
 
@@ -129,4 +131,6 @@ See the format for yourself, without pressure, on the [free Hogan practice run o
 
 ---
 
-<!-- nav:bottom -->← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Hogan Development Survey (HDS)](hds.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [15-minute diagnostic](../diagnostic.md) | Next: [Hogan Development Survey (HDS)](hds.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->

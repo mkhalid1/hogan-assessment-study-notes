@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../README.md#contents) · Previous: [For leaders: feedback and development](feedback-and-development.md) · Next: [FAQ](faq.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../README.md#contents) · Previous: [For leaders: feedback and development](feedback-and-development.md) · Next: [FAQ](faq.md)
+<!-- /nav:top -->
 
 # Test-day checklist
 
@@ -45,4 +47,6 @@ If you have never rated personality statements before, a short run beforehand ma
 
 ---
 
-<!-- nav:bottom -->← Previous: [For leaders: feedback and development](feedback-and-development.md) | Next: [FAQ](faq.md) → | [Back to contents](../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [For leaders: feedback and development](feedback-and-development.md) | Next: [FAQ](faq.md) → | [Back to contents](../README.md#contents)
+<!-- /nav:bottom -->

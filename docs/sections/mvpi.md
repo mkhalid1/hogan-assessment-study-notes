@@ -1,4 +1,6 @@
-<!-- nav:top -->[Contents](../../README.md#contents) · Previous: [Hogan Development Survey (HDS)](hds.md) · Next: [Answering honestly and well](../answering-well.md)<!-- /nav:top -->
+<!-- nav:top -->
+[Contents](../../README.md#contents) · Previous: [Hogan Development Survey (HDS)](hds.md) · Next: [Answering honestly and well](../answering-well.md)
+<!-- /nav:top -->
 
 # Motives, Values, Preferences Inventory (MVPI)
 
@@ -116,4 +118,6 @@ Get a feel for the statement format on the [free Hogan practice run on PrepClubs
 
 ---
 
-<!-- nav:bottom -->← Previous: [Hogan Development Survey (HDS)](hds.md) | Next: [Answering honestly and well](../answering-well.md) → | [Back to contents](../../README.md#contents)<!-- /nav:bottom -->
+<!-- nav:bottom -->
+← Previous: [Hogan Development Survey (HDS)](hds.md) | Next: [Answering honestly and well](../answering-well.md) → | [Back to contents](../../README.md#contents)
+<!-- /nav:bottom -->
