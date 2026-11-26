@@ -110,11 +110,11 @@ Each snapshot describes what someone finds most rewarding at work. Name the MVPI
 - **3 to 4:** check the pairs that get mixed up: Recognition and Power, Altruistic and Affiliation, Security and Tradition.
 - **2 or fewer:** reread the values table and say the high and low end of each value out loud.
 
-Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ## Next step
 
-Get a feel for the statement format on the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), then use the [7-day plan](../study-plans.md#7-day-plan) to prepare for the interview that often follows.
+Get a feel for the statement format on the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment), then use the [7-day plan](../study-plans.md#7-day-plan) to prepare for the interview that often follows.
 
 ---
 

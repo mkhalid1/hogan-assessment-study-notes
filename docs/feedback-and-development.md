@@ -60,7 +60,7 @@ Notice that nothing here says Rachel is a good or bad leader. It describes how s
 
 ## Keep practising the format
 
-If you want to see the statement format before your programme starts, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+If you want to see the statement format before your programme starts, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ---
 

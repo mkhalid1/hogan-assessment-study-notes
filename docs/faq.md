@@ -68,7 +68,7 @@ Hogan's product pages say the HPI, HDS and MVPI are available in more than 40 la
 
 ## Where can I practise for free?
 
-For a feel of the statement format, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment). To check your understanding of the scales, use the [diagnostic](diagnostic.md) and the worked examples in each section guide.
+For a feel of the statement format, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment). To check your understanding of the scales, use the [diagnostic](diagnostic.md) and the worked examples in each section guide.
 
 ---
 

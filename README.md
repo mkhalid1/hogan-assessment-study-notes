@@ -2,7 +2,7 @@
 
 A free, complete guide to the Hogan personality assessments: what the HPI, HDS and MVPI measure, what every scale means at work, how scoring and percentiles really work, how to answer honestly and calmly, and how to prepare for the feedback session or interview that often follows. There are no right answers to memorise on a personality inventory, so the 21 practice items here are worked examples that teach you to read a Hogan profile. Facts about the Hogan come only from Hogan Assessments' own pages and documents, each one [cited](docs/sources.md).
 
-Want to see the format first? Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
+Want to see the format first? Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment), or the shorter [15-minute diagnostic](docs/diagnostic.md) in this repo.
 
 ## Start here
 
@@ -156,7 +156,7 @@ Every inventory guide has the same parts: what it measures, how the statements l
 - **Commit before you peek.** Answers are hidden under "Answers and explanations". Decide first, then open them.
 - **Read every explanation,** including for items you got right. Most say why the nearest wrong answer is wrong, which is where the scales become clear.
 - **Use your own examples.** The [study plans](docs/study-plans.md) ask you to write real situations for each inventory. That is the preparation that pays off in a feedback session or interview.
-- **Get used to the format.** The notes explain the scales. A practice run, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), makes 20 minutes of rating statements feel familiar.
+- **Get used to the format.** The notes explain the scales. A practice run, such as the [free one on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment), makes 20 minutes of rating statements feel familiar.
 - **Clone or fork it** to annotate your own copy. The structure also works as a GitBook space: see [SUMMARY.md](SUMMARY.md).
 
 ## About the practice items

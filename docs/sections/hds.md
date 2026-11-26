@@ -126,11 +126,11 @@ Each snapshot describes how someone behaves when they are under strain. Name the
 
 This score measures your understanding of the HDS, not your personality.
 
-Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ## Next step
 
-Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment) to get used to the statement format, then read [feedback and development](../feedback-and-development.md) if your HDS is part of a leadership programme.
+Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment) to get used to the statement format, then read [feedback and development](../feedback-and-development.md) if your HDS is part of a leadership programme.
 
 ---
 

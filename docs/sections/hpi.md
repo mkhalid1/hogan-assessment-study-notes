@@ -123,11 +123,11 @@ HPI results are reported as percentiles against a norm group of working adults. 
 
 This score measures how well you understand the HPI. It says nothing about your own personality, and it will not change your result on the real inventory.
 
-Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+Want more? The free timed Hogan practice test on PrepClubs has the full 71 questions, scored by section: [free Hogan practice test on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ## Next step
 
-See the format for yourself, without pressure, on the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment). Then read [answering honestly and well](../answering-well.md) before the real thing.
+See the format for yourself, without pressure, on the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment). Then read [answering honestly and well](../answering-well.md) before the real thing.
 
 ---
 

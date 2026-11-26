@@ -55,7 +55,7 @@ These items are original, written for these notes. They are not taken from Hogan
 
 If you got all six, go straight to [answering honestly and well](answering-well.md) and the [study plans](study-plans.md).
 
-For a feel of the real format, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+For a feel of the real format, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ---
 

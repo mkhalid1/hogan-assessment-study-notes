@@ -43,7 +43,7 @@ A short list for the day you take the inventories. Hogan's own advice is marked;
 
 ## A practice run first
 
-If you have never rated personality statements before, a short run beforehand makes the real one feel familiar. Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+If you have never rated personality statements before, a short run beforehand makes the real one feel familiar. Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ---
 

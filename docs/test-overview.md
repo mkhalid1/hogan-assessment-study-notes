@@ -61,7 +61,7 @@ Hogan's inventories measure **reputation**: how you are likely to be seen by the
 
 ## See the format
 
-If you want to see what rating statements for 20 minutes feels like, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment), then take the [15-minute diagnostic](diagnostic.md) to check how well you understand the scales.
+If you want to see what rating statements for 20 minutes feels like, try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment), then take the [15-minute diagnostic](diagnostic.md) to check how well you understand the scales.
 
 ---
 

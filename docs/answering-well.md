@@ -62,7 +62,7 @@ If you have no work history, use people you know from study, sport, volunteering
 | Getting used to the format with a practice run | Asking a friend or an AI tool what to pick |
 | Preparing for the feedback or interview conversation | Taking the real inventory while rushed or distracted |
 
-A practice run helps with the second column's temptation: once the format is familiar, there is less urge to second-guess. Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=study-notes&utm_content=hogan-assessment).
+A practice run helps with the second column's temptation: once the format is familiar, there is less urge to second-guess. Try the [free Hogan practice run on PrepClubs](https://prepclubs.com/free-practice-tests/hogan-assessment?utm_source=github&utm_medium=referral&utm_campaign=daxcr9&utm_content=hogan-assessment).
 
 ---
 
